@@ -10,6 +10,7 @@ import {
   Award,
 } from "lucide-react";
 import { servicesData } from "@/data/services";
+import { locationsData } from "@/data/locations";
 
 export function Footer() {
   return (
@@ -165,6 +166,22 @@ export function Footer() {
               </li>
             </ul>
           </div>
+        </div>
+
+        {/* Goa Locations Strip */}
+        <div className="py-6 border-b border-slate-800 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs">
+          <span className="font-bold text-white uppercase tracking-wider font-telemetry">
+            Goa Coverage:
+          </span>
+          {locationsData.map((loc) => (
+            <Link
+              key={loc.slug}
+              href={`/locations/${loc.slug}`}
+              className="text-slate-400 hover:text-sky-400 transition-colors font-medium"
+            >
+              Drone Shoots in {loc.name}
+            </Link>
+          ))}
         </div>
 
         {/* Bottom Bar */}

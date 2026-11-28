@@ -30,7 +30,7 @@ export const blogsData: BlogPost[] = [
     publishedDate: "January 15, 2025",
     author: "DroneSkylineGoa Team",
     excerpt: "Discover the most breathtaking spots in North and South Goa for drone photography, from the red cliffs of Vagator to the serene backwaters of Divar Island.",
-    heroImage: "/assets/images/01.jpeg",
+    heroImage: "/assets/images/blogs/best-drone-shoot-locations-in-goa.jpg",
     keyTakeaways: [
       "Vagator and Chapora offer iconic dramatic coastal cliff panoramas.",
       "Divar Island and Chorao present lush, untouched emerald backwaters and bird sanctuaries.",
@@ -85,7 +85,7 @@ export const blogsData: BlogPost[] = [
     publishedDate: "February 2, 2025",
     author: "DroneSkylineGoa Team",
     excerpt: "Learn how seasons, tides, and sunlight angles impact aerial photography in Goa, and how to plan the perfect golden hour drone flight.",
-    heroImage: "/assets/images/IMG_7154.JPG.jpeg",
+    heroImage: "/assets/images/blogs/best-time-for-drone-photography-goa.jpg",
     keyTakeaways: [
       "October to March offers crystal-clear skies, low humidity, and calm coastal winds.",
       "The Golden Hour window in Goa is roughly 6:15 AM - 7:30 AM and 5:15 PM - 6:30 PM.",
@@ -124,7 +124,7 @@ export const blogsData: BlogPost[] = [
     publishedDate: "March 10, 2025",
     author: "DroneSkylineGoa Team",
     excerpt: "From the grand mandap reveal to romantic oceanfront couple portraits, discover the 7 aerial shots every couple needs for their Goa wedding film.",
-    heroImage: "/assets/images/IMG_1012.JPG.jpeg",
+    heroImage: "/assets/images/blogs/top-wedding-drone-shots-goa.jpg",
     keyTakeaways: [
       "The 'Oceanfront Top-Down' captures the bride’s veil trailing across the beach sands.",
       "The 'Baraat Hyperlapse' shows the full scale of procession energy and color bombs.",
@@ -166,7 +166,7 @@ export const blogsData: BlogPost[] = [
     publishedDate: "March 28, 2025",
     author: "DroneSkylineGoa Team",
     excerpt: "Discover how luxury hotels and boutique resorts in Goa use aerial video tours to increase direct booking rates and stand out on OTAs.",
-    heroImage: "/assets/images/01.jpeg",
+    heroImage: "/assets/images/blogs/why-resorts-need-drone-videography.jpg",
     keyTakeaways: [
       "Aerial video gives prospective guests immediate spatial understanding of beachfront proximity.",
       "Resort video banners on homepage increase visitor session duration by up to 88%.",
@@ -202,7 +202,7 @@ export const blogsData: BlogPost[] = [
     publishedDate: "April 14, 2025",
     author: "DroneSkylineGoa Team",
     excerpt: "A tactical guide for Goa hotel general managers and marketing heads on creating multi-channel video assets that drive reservations.",
-    heroImage: "/assets/images/IMG_0992.JPG.jpeg",
+    heroImage: "/assets/images/blogs/how-drone-videos-boost-hotel-marketing.jpg",
     keyTakeaways: [
       "Repurpose one master shoot into 16:9 website hero, 9:16 Instagram reels, and OTA listings.",
       "Highlight experiential amenities like poolside dining, private cabanas, and river cruises.",
@@ -221,6 +221,133 @@ export const blogsData: BlogPost[] = [
       title: "How Drone Videos Boost Hotel Marketing Goa – Strategy Guide | DroneSkylineGoa75",
       description: "Practical guide on using aerial drone videos to supercharge your Goa hotel marketing across OTAs, websites, and social media campaigns.",
       keywords: ["Hotel Marketing Drone Video Goa", "Hospitality Drone Guide", "Goa Hotel Video Strategy", "Tourism Video Production Goa"]
+    }
+  },
+  {
+    slug: "drone-photography-price-goa",
+    title: "Drone Photography & Videography Cost in Goa: 2026 Pricing Guide",
+    category: "Pricing & Planning",
+    readTime: "5 min read",
+    publishedDate: "November 10, 2026",
+    author: "DroneSkylineGoa Team",
+    excerpt: "Transparent breakdown of drone shoot rates in Goa for weddings, luxury resorts, real estate plots, and 9:16 social media reels—plus what affects final pricing.",
+    heroImage: "/assets/images/01.jpeg",
+    keyTakeaways: [
+      "Short 1–2 hour aerial photo/reel shoots typically cost less than full-day resort or multi-day wedding coverage.",
+      "Pricing depends on flight duration, 4K editing/color grading, FPV indoor flythroughs, and delivery turnaround.",
+      "Hiring a DGCA-certified pilot protects your event or brand from fines and last-minute flight shutdowns."
+    ],
+    contentSections: [
+      {
+        heading: "1. What Determines Drone Shoot Pricing in Goa?",
+        body: [
+          "Drone photography and videography rates in Goa vary based on shoot duration (half-day vs. full-day), sensor quality (standard 4K vs. Hasselblad 4/3 or Apple ProRes 422 HQ), and post-production deliverables.",
+          "A single-location real estate elevation shoot requires fewer flight batteries and simpler editing than a 2-day destination wedding or a multi-reel luxury resort campaign."
+        ],
+        tips: [
+          "Bundle 16:9 website hero footage with 9:16 Instagram Reels in the same shoot to save 25–30% compared to separate bookings."
+        ]
+      },
+      {
+        heading: "2. Typical Shoot Categories & Deliverables",
+        body: [
+          "Social Media & Villa Reels: Ideal for cafes, boutique villas, and creators needing 24-hour express vertical edits.",
+          "Real Estate & Plot Mapping: Includes boundary overlays, floor-by-floor elevation views, and 48MP RAW stills for NRI buyers.",
+          "Weddings & Luxury Resorts: Multi-battery golden hour coverage, discreet low-noise flight, and full 4K color-graded master films."
+        ]
+      },
+      {
+        heading: "3. Why Cheap Unlicensed Pilots Cost More in the Long Run",
+        body: [
+          "Goa has strict DigitalSky airspace zones near Dabolim, Mopa, and coastal helipads. Unlicensed operators risk equipment confiscation or cancelled wedding/resort shoots. Always confirm DGCA certification and backup drone availability before booking."
+        ]
+      }
+    ],
+    relatedServices: ["drone-photography-goa", "drone-videography-goa", "wedding-drone-coverage-goa", "resort-drone-shoots-goa"],
+    seo: {
+      title: "Drone Photography & Videography Cost in Goa (2026 Guide) | DroneSkylineGoa75",
+      description: "Complete 2026 guide to drone shoot prices in Goa for weddings, resorts, real estate & reels. Learn what affects cost and how to get the best value.",
+      keywords: ["Drone Photography Price Goa", "Drone Shoot Cost Goa", "Wedding Drone Charges Goa", "Hire Drone Pilot Goa Price"]
+    }
+  },
+  {
+    slug: "dgca-drone-rules-goa",
+    title: "DGCA Drone Rules & No-Fly Zones in Goa: Everything You Need to Know",
+    category: "Regulations & Safety",
+    readTime: "6 min read",
+    publishedDate: "November 18, 2026",
+    author: "DroneSkylineGoa Team",
+    excerpt: "Planning a drone shoot in Goa? Understand DigitalSky Green, Yellow, and Red zones around Dabolim, Mopa, beaches, and resorts so your shoot stays 100% legal.",
+    heroImage: "/assets/images/services/drone-videography-goa.jpg",
+    keyTakeaways: [
+      "India's DigitalSky map divides Goa into Green (free up to 400 ft), Yellow (permission required), and Red (no-fly) zones.",
+      "Dabolim Airport (GOI) and Manohar International Airport (GOX) in Mopa have strict surrounding airspace buffers.",
+      "Commercial shoots at resorts and events should always use a DGCA-certified pilot with UIN-registered drones."
+    ],
+    contentSections: [
+      {
+        heading: "1. Green, Yellow & Red Zones in Goa",
+        body: [
+          "Under DGCA Drone Rules, Goa's airspace is mapped on the DigitalSky portal. Most popular tourist beaches and villa belts—such as Vagator, Anjuna, Assagao, Palolem, and Cavelossim—sit in Green or conditional Yellow zones depending on altitude.",
+          "Areas immediately bordering Dabolim Airport (Vasco/Bogmalo), Mopa Airport, INS Hansa naval base, and select government installations are strictly restricted."
+        ]
+      },
+      {
+        heading: "2. What Resorts, Couples & Builders Should Check",
+        body: [
+          "If you are hosting a destination wedding or shooting a luxury resort commercial, ensure your drone team carries a valid Remote Pilot Certificate (RPC), Drone UIN registration, and active third-party liability insurance.",
+          "At DroneSkylineGoa75, we handle all DigitalSky airspace checks and venue clearances before shoot day so there are zero surprises."
+        ],
+        tips: [
+          "Share your exact Google Maps pin when booking so our pilots can verify the airspace zone within minutes."
+        ]
+      }
+    ],
+    relatedServices: ["commercial-drone-filming-goa", "wedding-drone-coverage-goa", "resort-drone-shoots-goa"],
+    seo: {
+      title: "DGCA Drone Rules & No-Fly Zones in Goa (2026) | DroneSkylineGoa75",
+      description: "Are drones allowed in Goa? Complete guide to DGCA rules, DigitalSky Green/Yellow/Red zones near Dabolim & Mopa, and legal commercial drone shoots.",
+      keywords: ["DGCA Drone Rules Goa", "Can I Fly Drone in Goa", "Goa Drone No Fly Zone", "Legal Drone Shoot Goa"]
+    }
+  },
+  {
+    slug: "fpv-drone-flythrough-goa",
+    title: "FPV Drone Flythroughs in Goa: Why Resorts, Villas & Cafes Love Them",
+    category: "Cinematography Trends",
+    readTime: "4 min read",
+    publishedDate: "November 25, 2026",
+    author: "DroneSkylineGoa Team",
+    excerpt: "Discover how one-take indoor-to-outdoor CineWhoop FPV drone tours are helping Goa villas, beach clubs, and boutique hotels double their social engagement.",
+    heroImage: "/assets/images/services/social-media-reels-goa.jpg",
+    keyTakeaways: [
+      "CineWhoop FPV drones have enclosed propeller guards, making them safe for indoor lobbies, villas, and restaurants.",
+      "A single continuous flythrough connects your entrance, pool, suites, and beach view in 30–45 seconds.",
+      "FPV reels consistently outperform static walkthroughs on Instagram Reels and YouTube Shorts."
+    ],
+    contentSections: [
+      {
+        heading: "1. What Is a CineWhoop FPV Flythrough?",
+        body: [
+          "Unlike large outdoor camera drones, a CineWhoop FPV drone is compact, lightweight, and fitted with full 360-degree ducted propeller guards. It can glide smoothly through open doorways, skim past dining tables, weave around poolside cabanas, and soar straight out over the Arabian Sea in one uninterrupted shot."
+        ]
+      },
+      {
+        heading: "2. Best Goa Businesses for FPV Tours",
+        body: [
+          "Luxury Villas in Assagao & Siolim: Show guests the exact flow from living room to infinity pool.",
+          "Beach Clubs & Cafes in Vagator & Anjuna: Capture atmosphere, decor, and ocean views in one viral-ready 9:16 reel.",
+          "Boutique Resorts in South Goa: Highlight spa pavilions, beachfront lawns, and sunset decks."
+        ],
+        tips: [
+          "Schedule indoor/outdoor FPV shoots 1 hour before sunset so interior warm lights and outdoor golden sky balance naturally."
+        ]
+      }
+    ],
+    relatedServices: ["resort-drone-shoots-goa", "social-media-reels-goa", "real-estate-drone-photography-goa"],
+    seo: {
+      title: "FPV Drone Flythroughs in Goa for Resorts, Villas & Cafes | DroneSkylineGoa75",
+      description: "Boost bookings with one-take CineWhoop FPV drone flythroughs in Goa. Safe indoor/outdoor aerial tours for luxury villas, cafes, and resorts.",
+      keywords: ["FPV Drone Goa", "Indoor Drone Flythrough Goa", "Villa Drone Tour Goa", "Resort FPV Video Goa"]
     }
   }
 ];

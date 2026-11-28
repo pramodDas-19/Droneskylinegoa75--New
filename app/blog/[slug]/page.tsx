@@ -14,6 +14,7 @@ import {
 import { blogsData } from "@/data/blogs";
 import { servicesData } from "@/data/services";
 import { HomeCta } from "@/components/home/HomeCta";
+import { buildBreadcrumbJsonLd, SITE_URL } from "@/lib/seo";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -45,7 +46,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: post.seo.title,
       description: post.seo.description,
-      url: `https://droneskylinegoa75.com/blog/${post.slug}`,
+      url: `${SITE_URL}/blog/${post.slug}`,
       type: "article",
       publishedTime: post.publishedDate,
       authors: [post.author],
@@ -57,6 +58,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           alt: post.title,
         },
       ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.seo.title,
+      description: post.seo.description,
+      images: [post.heroImage],
     },
   };
 }
@@ -73,33 +80,50 @@ export default async function BlogPostPage({ params }: Props) {
     post.relatedServices.includes(s.slug)
   );
 
+  const postUrl = `${SITE_URL}/blog/${post.slug}`;
+
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: post.title,
-    image: `https://droneskylinegoa75.com${post.heroImage}`,
+    image: `${SITE_URL}${post.heroImage}`,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": postUrl,
+    },
     author: {
       "@type": "Organization",
       name: post.author,
-      url: "https://droneskylinegoa75.com",
+      url: SITE_URL,
     },
     publisher: {
       "@type": "Organization",
       name: "DroneSkylineGoa75",
       logo: {
         "@type": "ImageObject",
-        url: "https://droneskylinegoa75.com/assets/logo/logo.png",
+        url: `${SITE_URL}/assets/logo/logo.png`,
       },
     },
     datePublished: post.publishedDate,
+    dateModified: post.publishedDate,
     description: post.excerpt,
   };
+
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: "Home", url: SITE_URL },
+    { name: "Blog", url: `${SITE_URL}/blog` },
+    { name: post.title, url: postUrl },
+  ]);
 
   return (
     <article className="space-y-0 bg-[#f8fafc]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
       {/* 1. ARTICLE HERO BANNER */}

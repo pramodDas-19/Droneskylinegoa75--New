@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { servicesData } from "@/data/services";
 import { blogsData } from "@/data/blogs";
+import { locationsData } from "@/data/locations";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://droneskylinegoa75.com";
@@ -29,12 +30,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // Dynamic Blog Pages (5 Pages)
-  const blogPages = blogsData.map((blog) => ({
-    url: `${baseUrl}/blog/${blog.slug}`,
+  const blogPages = blogsData.map((blog) => {
+    const parsedDate = new Date(blog.publishedDate);
+    return {
+      url: `${baseUrl}/blog/${blog.slug}`,
+      lastModified: Number.isNaN(parsedDate.getTime()) ? new Date() : parsedDate,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    };
+  });
+
+  // Dynamic Location Pages (5 Pages)
+  const locationPages = locationsData.map((loc) => ({
+    url: `${baseUrl}/locations/${loc.slug}`,
     lastModified: new Date(),
-    changeFrequency: "monthly" as const,
-    priority: 0.7,
+    changeFrequency: "weekly" as const,
+    priority: 0.85,
   }));
 
-  return [...staticPages, ...servicePages, ...blogPages];
+  return [...staticPages, ...servicePages, ...locationPages, ...blogPages];
 }

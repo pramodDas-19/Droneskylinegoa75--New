@@ -41,7 +41,7 @@ export const servicesData: ServiceItem[] = [
       "Our drone photography services deliver ultra-sharp 48MP raw and color-graded aerial stills across Goa. Whether documenting sprawling coastal landscapes, private beach properties, or architectural marvels, our DGCA-certified pilots frame every angle with meticulous balance and golden hour lighting.",
       "We operate flagship camera drones capable of capturing dynamic panoramas, top-down orthomosaic perspectives, and wide-angle vistas that impossible to shoot from ground level."
     ],
-    heroImage: "/assets/images/01.jpeg",
+    heroImage: "/assets/images/services/drone-photography-goa.jpg",
     features: [
       {
         title: "48MP RAW & HDR Stills",
@@ -107,7 +107,7 @@ export const servicesData: ServiceItem[] = [
       "Our drone videography services bring cinematic storytelling to Goa's coastal landscapes, luxury resorts, and high-energy productions. Shooting in 4K at 60fps and 10-bit D-Log, we deliver Hollywood-grade footage with rich colors and dynamic lighting.",
       "From high-speed speedboats cutting through the Arabian Sea to calm sun-drenched resort walk-throughs, our certified pilots bring precision flight mastery to every scene."
     ],
-    heroImage: "/assets/images/IMG_7154.JPG.jpeg",
+    heroImage: "/assets/images/services/drone-videography-goa.jpg",
     features: [
       {
         title: "4K 60FPS & 10-Bit Color",
@@ -169,7 +169,7 @@ export const servicesData: ServiceItem[] = [
       "A destination wedding in Goa deserves visuals as unforgettable as the celebration itself. DroneSkylineGoa75 specializes in discreet, safety-first drone coverage that captures breathtaking venue reveals, baraat processions, beachside pheras, and sunset couple portraits.",
       "We coordinate closely with your primary wedding photography and cinematography teams to ensure seamless coverage without interrupting intimate moments or distracting guests."
     ],
-    heroImage: "/assets/images/IMG_1012.JPG.jpeg",
+    heroImage: "/assets/images/services/wedding-drone-coverage-goa.jpg",
     features: [
       {
         title: "Discreet & Low-Noise Flight",
@@ -231,7 +231,7 @@ export const servicesData: ServiceItem[] = [
       "In the competitive hospitality landscape of Goa, aerial visuals are the single most powerful tool to communicate property scale, luxury ambiance, and beachfront proximity.",
       "We create dynamic promotional films that guide future guests through your entrance, swimming pools, private villas, spa pavilions, and ocean views in a seamless, inviting narrative."
     ],
-    heroImage: "/assets/images/01.jpeg",
+    heroImage: "/assets/images/services/resort-drone-shoots-goa.jpg",
     features: [
       {
         title: "Full Property Scale Showcase",
@@ -293,7 +293,7 @@ export const servicesData: ServiceItem[] = [
       "Goa's real estate market attracts high-net-worth buyers from Mumbai, Delhi, Bengaluru, and abroad who make purchase decisions based on digital media. Our drone photography and mapping services provide complete site context.",
       "We highlight plot perimeters with graphic overlay outlines, showcase road connectivity, and capture elevations from proposed future balcony heights."
     ],
-    heroImage: "/assets/images/IMG_0992.JPG.jpeg",
+    heroImage: "/assets/images/services/real-estate-drone-photography-goa.jpg",
     features: [
       {
         title: "Plot Boundary Overlays",
@@ -355,7 +355,7 @@ export const servicesData: ServiceItem[] = [
       "From high-octane coastal chases to sweeping historical monument reveals, our commercial drone production unit brings director-level cinematography to high-stakes productions.",
       "We provide multi-operator setups (dedicated pilot + dedicated camera operator), live HDMI director feed monitors, and Apple ProRes recording for seamless integration into Hollywood and Bollywood pipelines."
     ],
-    heroImage: "/assets/images/IMG_7128.JPG.jpeg",
+    heroImage: "/assets/images/services/commercial-drone-filming-goa.jpg",
     features: [
       {
         title: "Dual-Operator Flight Crew",
@@ -417,7 +417,7 @@ export const servicesData: ServiceItem[] = [
       "Social media algorithms favor dynamic, high-retention vertical content. Our specialized social media drone packages deliver punchy 9:16 reels synced to trending audio with speed ramps and eye-catching transitions.",
       "Perfect for beach clubs, cafe launches, travel influencers, event promoters, and lifestyle businesses looking to grow their Goa presence."
     ],
-    heroImage: "/assets/images/IMG_0465.JPG.jpeg",
+    heroImage: "/assets/images/services/social-media-reels-goa.jpg",
     features: [
       {
         title: "Native 9:16 Vertical Framing",

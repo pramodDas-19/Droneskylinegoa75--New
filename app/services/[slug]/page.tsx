@@ -19,6 +19,7 @@ import { servicesData, ServiceItem } from "@/data/services";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { HomeCta } from "@/components/home/HomeCta";
+import { buildBreadcrumbJsonLd, buildFaqJsonLd, SITE_URL } from "@/lib/seo";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -50,7 +51,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: service.seo.title,
       description: service.seo.description,
-      url: `https://droneskylinegoa75.com/services/${service.slug}`,
+      url: `${SITE_URL}/services/${service.slug}`,
       images: [
         {
           url: service.heroImage,
@@ -59,6 +60,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           alt: service.title,
         },
       ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: service.seo.title,
+      description: service.seo.description,
+      images: [service.heroImage],
     },
   };
 }
@@ -71,10 +78,15 @@ export default async function ServiceDetailPage({ params }: Props) {
     notFound();
   }
 
+  const serviceUrl = `${SITE_URL}/services/${service.slug}`;
+
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
+    name: service.title,
     serviceType: service.title,
+    url: serviceUrl,
+    image: `${SITE_URL}${service.heroImage}`,
     provider: {
       "@type": "LocalBusiness",
       name: "DroneSkylineGoa75",
@@ -91,11 +103,26 @@ export default async function ServiceDetailPage({ params }: Props) {
     description: service.description,
   };
 
+  const faqJsonLd = buildFaqJsonLd(service.faqs);
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: "Home", url: SITE_URL },
+    { name: "Services", url: `${SITE_URL}/services` },
+    { name: service.shortTitle, url: serviceUrl },
+  ]);
+
   return (
     <div className="space-y-0 bg-[#f8fafc]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
       {/* 1. HERO BANNER (Full-Bleed Service Photo Background) */}

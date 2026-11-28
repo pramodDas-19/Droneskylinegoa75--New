@@ -5,6 +5,8 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
 import { MobileActionBar } from "@/components/layout/MobileActionBar";
+import { testimonialsData } from "@/data/testimonials";
+import { servicesData } from "@/data/services";
 
 const plusJakarta = Plus_Jakarta_Sans({
   variable: "--font-heading",
@@ -144,6 +146,41 @@ const jsonLd = {
     "Colva",
     "Assagao",
   ],
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: (
+      testimonialsData.reduce((sum, t) => sum + t.rating, 0) /
+      testimonialsData.length
+    ).toFixed(1),
+    reviewCount: testimonialsData.length,
+    bestRating: "5",
+    worstRating: "1",
+  },
+  review: testimonialsData.map((t) => ({
+    "@type": "Review",
+    author: {
+      "@type": "Person",
+      name: t.name,
+    },
+    reviewRating: {
+      "@type": "Rating",
+      ratingValue: t.rating,
+      bestRating: "5",
+    },
+    reviewBody: t.comment,
+  })),
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Drone Photography & Videography Services in Goa",
+    itemListElement: servicesData.map((s) => ({
+      "@type": "Offer",
+      itemOffered: {
+        "@type": "Service",
+        name: s.title,
+        url: `https://droneskylinegoa75.com/services/${s.slug}`,
+      },
+    })),
+  },
 };
 
 export default function RootLayout({
